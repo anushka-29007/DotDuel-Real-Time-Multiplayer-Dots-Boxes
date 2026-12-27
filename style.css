@@ -1,6 +1,6 @@
 html {
     min-height: 100%;
-    background: url("images/image.png") center center / cover fixed no-repeat;
+    background: url("image.png") center center / cover fixed no-repeat;
     background-color: rgb(25, 15, 38);
 }
 
