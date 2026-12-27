@@ -5,8 +5,8 @@
   "description": "Multiplayer Dots and Boxes game",
 
   "scripts": {
-    "start": "node public/server.js",
-    "dev": "node public/server.js"
+    "start": "node server.js",
+    "dev": "node server.js"
   },
   "dependencies": {
     "express": "^5.0.0",
